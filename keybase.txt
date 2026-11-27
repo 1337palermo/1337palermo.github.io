@@ -1,0 +1,56 @@
+==================================================================
+https://keybase.io/1337palermo
+--------------------------------------------------------------------
+
+I hereby claim:
+
+  * I am an admin of https://1337palermo.github.io
+  * I am 1337palermo (https://keybase.io/1337palermo) on keybase.
+  * I have a public key ASBZ9Nw1Qo4M4SESVJT12W_2DB5fUp6XdL7mA3HFQR7VQwo
+
+To do so, I am signing this object:
+
+{
+  "body": {
+    "key": {
+      "eldest_kid": "012059f4dc35428e0ce121125494f5d96ff60c1e5f529e9774bee60371c5411ed5430a",
+      "host": "keybase.io",
+      "kid": "012059f4dc35428e0ce121125494f5d96ff60c1e5f529e9774bee60371c5411ed5430a",
+      "uid": "71287c3d9296a8906bf01564dcf81919",
+      "username": "1337palermo"
+    },
+    "merkle_root": {
+      "ctime": 1795774679,
+      "hash": "6784f003ca4e9b5a010de846be000cbb85104e45611df8d9afa35e7b28ff1cf44ce6faa7d8496306dbb8bece0c554a2ebc7c20e578afca1b7bd06fb1f51f9a48",
+      "hash_meta": "d7a7608939b50fe4e1969dbe114c70f13b830338d21008f53689713fbfa79095",
+      "seqno": 27905478
+    },
+    "service": {
+      "entropy": "YSMRHE9T2RJw1zFZZZVh4Jpg",
+      "hostname": "1337palermo.github.io",
+      "protocol": "https:"
+    },
+    "type": "web_service_binding",
+    "version": 2
+  },
+  "client": {
+    "name": "keybase.io go client",
+    "version": "6.6.3"
+  },
+  "ctime": 1795774756,
+  "expire_in": 504576000,
+  "prev": "0f01a1a4c571d182942dbc9ec1a826721d58f9d3050c6109b9232c2102c8bb01",
+  "seqno": 7,
+  "tag": "signature"
+}
+
+which yields the signature:
+
+hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEgWfTcNUKODOEhElSU9dlv9gweX1Kel3S+5gNxxUEe1UMKp3BheWxvYWTESpcCB8QgDwGhpMVx0YKULbyewagmch1Y+dMFDGEJuSMsIQLIuwHEICzGNCnO0hbJ0kOH6SKLCq4bjdMRnfqFS+eIvu7mLJFaAgHCo3NpZ8RAj0H3lorcArlkQVW56bgp/rMBZZl+1NBasuk5vrYRHkF462TMWSgJYg9es4yIgpU6zw8gfvE7ndrzkYvuzYpwAahzaWdfdHlwZSCkaGFzaIKkdHlwZQildmFsdWXEIIMnU6xlkOgGJJr2BZd/MpVzgtwOfWzYQ72ccD75/HLMo3RhZ80CAqd2ZXJzaW9uAQ==
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/1337palermo
+
+==================================================================
